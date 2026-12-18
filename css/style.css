@@ -90,21 +90,21 @@ body {
 }
 
 .woods {
-    background-image: url(/images/bg_01.png);
+    background-image: url(../images/bg_01.png);
     background-size: contain;
 }
 
 .water {
-    background-image: url(/images/bg_02.png);
+    background-image: url(../images/bg_02.png);
     background-size: contain;
 }
 
 .underground {
-    background-image: url(/images/bg_04.png);
+    background-image: url(../images/bg_04.png);
     background-size: contain;
 }
 
 .sky {
-    background-image: url(/images/bg_03.png);
+    background-image: url(../images/bg_03.png);
     background-size: contain;
 }
