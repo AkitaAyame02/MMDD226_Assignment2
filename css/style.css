@@ -89,6 +89,8 @@ body {
     max-width: 100%
 }
 
+/*This code is weird. For some reason, Github removes the two periods before the images. However, when using "inspect element" and adding the two periods in, it works as intended. This code does absolutely work, Github is being weird, I think.*/
+
 .woods {
     background-image: url(../images/bg_01.png);
     background-size: contain;
